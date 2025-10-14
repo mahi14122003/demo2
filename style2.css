@@ -1,0 +1,19 @@
+.box{
+    width:100px;
+    height:100px;
+    border:10px solid black;
+    border-top:10px solid transparent;
+    border-radius: 100%;
+    animation-name: movingbox;
+    animation-duration: 1s;
+    animation-timing-function:ease;
+    animation-iteration-count: infinite;
+}
+@keyframes movingbox{
+    from{
+        transform:rotate(0deg);
+    }
+    to{
+        transform:rotate(360deg);
+    }
+}
